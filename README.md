@@ -284,6 +284,11 @@ No patient records, personal information, database backups, passwords, authentic
 All security testing must be conducted only in authorised environments with explicit written permission.
 
 ---
+## 📸 Vulnerability Findings Summary
+
+![Vulnerability Findings](screenshots/vulnerability-findings-summary.png)
+
+*Illustrative dashboard based on the supplied educational training exercise.*
 
 <div align="center">
 
