@@ -44,10 +44,10 @@ The exercise was organised into four major milestones.
 
 | Milestone | Assessment Area |
 |---|---|
-| PM1 | Initial Access |
-| PM2 | Document Encryption |
-| PM3 | Deep Reconnaissance |
-| PM4 | Penetration Testing Report |
+| Milestone 1 | Initial Access |
+| Milestone 2 | Crack the Encryption |
+| Milestone 3 | Deep Reconnaissance |
+| Milestone 4 | Penetration Testing Report |
 
 The assessment followed a structured approach to understand how individual security weaknesses could contribute to broader information-security risks.
 
@@ -165,7 +165,7 @@ The exercise identified seven major security findings.
 |---|---|---|
 | V01 | Username Enumeration | Medium |
 | V02 | SQL Injection and Authentication Bypass | Critical |
-| V03 | Inadequate Access Control for Protected Documents | High |
+| V03 | Encrypted PDFs Accessible After Login Bypass | High |
 | V04 | Weak PDF Password Protection | High |
 | V05 | Sensitive PDF Metadata Exposure | Medium |
 | V06 | Directory Listing Misconfiguration | Critical |
@@ -270,7 +270,7 @@ This project strengthened my understanding of penetration-testing methodology an
 | Focus | Web Application Security |
 | Project Type | Educational Case Study |
 | Reference | Networkwalks Training Exercise |
-| Author | Sanchita Gandhi |
+| Author | Sanchita Hitesh Gandhi |
 | Year | 2026 |
 
 ## 12. Disclaimer
@@ -284,11 +284,6 @@ No patient records, personal information, database backups, passwords, authentic
 All security testing must be conducted only in authorised environments with explicit written permission.
 
 ---
-## 📸 Vulnerability Findings Summary
-
-![Vulnerability Findings](screenshots/vulnerability-findings-summary.png)
-
-*Illustrative dashboard based on the supplied educational training exercise.*
 
 <div align="center">
 
