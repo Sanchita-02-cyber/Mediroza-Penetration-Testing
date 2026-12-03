@@ -1,219 +1,294 @@
+# 🔐 Mediroza Hospital – Penetration Testing & Security Assessment
 
 <div align="center">
 
-# 🔐 MEDIROZA
-## Penetration Testing & Security Assessment
+**WEB APPLICATION SECURITY | VULNERABILITY ASSESSMENT | INFORMATION SECURITY**
 
-### Web Application Security | Vulnerability Assessment | Information Exposure
-
-![Cybersecurity](https://img.shields.io/badge/Domain-Cybersecurity-blue)
+![Domain](https://img.shields.io/badge/Domain-Cybersecurity-blue)
 ![Project](https://img.shields.io/badge/Project-Penetration%20Testing-green)
-![Status](https://img.shields.io/badge/Status-Case%20Study-orange)
+![Type](https://img.shields.io/badge/Type-Educational%20Case%20Study-orange)
 ![Year](https://img.shields.io/badge/Year-2026-lightgrey)
 
-**An Educational Cybersecurity Case Study**
+*Identifying Security Weaknesses. Understanding Risks. Recommending Solutions.*
 
 </div>
 
 ---
 
-## 📌 Table of Contents
+## 1. Introduction
 
-1. [Project Overview](#-project-overview)
-2. [Project Objectives](#-project-objectives)
-3. [Scope and Methodology](#-scope-and-methodology)
-4. [Assessment Process](#-assessment-process)
-5. [Vulnerability Assessment](#-vulnerability-assessment)
-6. [Risk Analysis](#-risk-analysis)
-7. [Recommendations and Remediation](#-recommendations-and-remediation)
-8. [Tools and Technologies](#-tools-and-technologies)
-9. [Key Learning Outcomes](#-key-learning-outcomes)
-10. [Conclusion](#-conclusion)
-11. [Disclaimer](#-disclaimer)
+As part of my cybersecurity learning journey, I worked through a penetration-testing case study based on a hospital-themed web application environment named Mediroza.
 
----
+The project focuses on understanding how security weaknesses in web applications can expose confidential information and affect the confidentiality, integrity and availability of systems.
 
-## 🔍 Project Overview
+During this assessment exercise, I studied different stages of penetration testing, including reconnaissance, authentication security, document encryption, metadata analysis, information disclosure and vulnerability reporting.
 
-The Mediroza Penetration Testing project is an educational case study focused on understanding common security weaknesses in a hospital-themed web application environment.
+I also analysed the identified vulnerabilities, their potential impact and the security measures that can be implemented to prevent similar issues.
 
-The exercise explores how weaknesses in authentication, input validation, document protection, file metadata and server configuration can contribute to information exposure.
+## 2. Project Objectives
 
-The assessment is organised into four milestones, covering initial access concepts, document security, deeper reconnaissance and security reporting.
+The main objectives of this project were:
 
-**Project Type:** Educational Penetration Testing Case Study  
-**Domain:** Web Application Security  
-**Focus:** Vulnerability Identification and Risk Assessment  
-**Reference Material:** Networkwalks training exercise
+- Understand the practical concepts of web application penetration testing.
+- Study reconnaissance and information-gathering techniques.
+- Identify authentication and input-validation weaknesses.
+- Understand document encryption and password security.
+- Examine the importance of file metadata protection.
+- Identify risks associated with exposed directories and database backups.
+- Classify vulnerabilities according to their severity.
+- Prepare suitable remediation recommendations.
 
-## 🎯 Project Objectives
+## 3. Scope and Methodology
 
-- Understand the fundamentals of web application penetration testing.
-- Identify common authentication and input validation weaknesses.
-- Understand document encryption and metadata security.
-- Recognise risks associated with exposed backups and directory listings.
-- Evaluate vulnerabilities based on their potential impact.
-- Recommend appropriate security controls and remediation measures.
+The exercise was organised into four major milestones.
 
-## 🧭 Scope and Methodology
-
-The educational exercise covers the following four milestones:
-
-| Milestone | Focus Area |
+| Milestone | Assessment Area |
 |---|---|
-| 1 | Initial Access and Authentication Security |
-| 2 | Document Encryption and Password Security |
-| 3 | Deep Reconnaissance and Information Exposure |
-| 4 | Penetration Testing Report and Remediation |
+| PM1 | Initial Access |
+| PM2 | Document Encryption |
+| PM3 | Deep Reconnaissance |
+| PM4 | Penetration Testing Report |
 
-## ⚙️ Assessment Process
+The assessment followed a structured approach to understand how individual security weaknesses could contribute to broader information-security risks.
 
-### Milestone 1: Initial Access
+## 4. Tools and Technologies Studied
 
-This phase focuses on understanding authentication-related weaknesses.
+The training exercise referenced the following tools and technologies:
 
-Areas studied:
+| Tool | Purpose |
+|---|---|
+| Kali Linux | Security testing environment |
+| cURL | Making HTTP requests |
+| WHOIS | Domain registration information |
+| DNSRecon | DNS information gathering |
+| WhatWeb | Website technology identification |
+| Networkwalks Hash Calculator | PDF hash extraction |
+| Networkwalks Password Cracker | Password security testing |
+| qpdf | PDF encryption and decryption |
+| ExifTool | File metadata examination |
+| SQL | Understanding database structures |
 
-- Reconnaissance using publicly accessible website information.
-- Identification of exposed application directories.
-- Username enumeration.
-- SQL injection vulnerability concepts.
-- Authentication and access-control weaknesses.
+*These tools are documented as part of the supplied exercise; this list does not claim independent execution of every tool.*
 
-**Key Learning:** Login mechanisms must securely handle user input and avoid revealing account information.
+## 5. Assessment Methodology
 
-### Milestone 2: Document Security
+### Milestone 1 – Initial Access
 
-This phase examines weaknesses associated with password-protected PDF documents.
+The first milestone focused on reconnaissance and authentication-related security weaknesses.
 
-Areas studied:
+The areas studied included:
+
+**1. Reconnaissance**
+
+I examined the role of the robots.txt file in identifying website directories and understanding how publicly accessible information can reveal application structure.
+
+**2. Login Page Analysis**
+
+The exercise demonstrated how exposed login pages can become an important area for security assessment.
+
+**3. Username Enumeration**
+
+I studied how different error messages for valid and invalid usernames can reveal account information.
+
+**4. SQL Injection**
+
+I examined how improper handling of user input can create SQL injection vulnerabilities and potentially compromise authentication mechanisms.
+
+**5. Access Control**
+
+The exercise demonstrated the risks associated with unauthorised access to protected application resources.
+
+**Key Learning:** Authentication systems should use secure input handling, generic error messages and proper access-control mechanisms.
+
+### Milestone 2 – Document Encryption
+
+The second milestone focused on password-protected PDF documents.
+
+The concepts covered included:
 
 - Understanding PDF encryption.
-- Hash extraction concepts.
-- Wordlist-based password security testing.
-- Differences between weak and strong passwords.
-- Secure handling of protected documents.
+- Extracting hashes from encrypted documents.
+- Understanding wordlist-based password testing.
+- Comparing password strength.
+- Understanding the importance of strong encryption and password policies.
 
-**Key Learning:** Weak passwords and inadequate document protection can expose confidential information.
+The exercise demonstrated how weak document passwords can reduce the protection provided by encryption.
 
-### Milestone 3: Deep Reconnaissance
+**Key Learning:** Confidential documents require strong passwords, appropriate encryption and controlled access.
 
-This phase focuses on identifying information that may be unintentionally exposed through files and server configurations.
+### Milestone 3 – Deep Reconnaissance
 
-Areas studied:
+The third milestone focused on identifying information that could be exposed through document properties and server misconfigurations.
 
-- PDF metadata examination.
-- Identifying information disclosure through document properties.
-- Understanding directory listing misconfiguration.
-- Database backup exposure risks.
-- Connecting discovered information to potential security weaknesses.
+**1. Metadata Analysis**
 
-**Key Learning:** Metadata and forgotten backup files can reveal information that organisations should protect.
+I studied how ExifTool can be used to examine PDF metadata, including author information and document comments.
 
-### Milestone 4: Penetration Testing Report
+**2. Information Disclosure**
 
-The final phase focuses on documenting the security findings and suggesting improvements.
+The exercise demonstrated how metadata may unintentionally reveal internal information about an organisation.
 
-Activities covered:
+**3. Directory Listing**
 
-- Vulnerability identification.
-- Risk classification.
-- Impact assessment.
-- Security recommendations.
-- Remediation planning.
+I examined the security risks associated with directory listing being enabled on a web server.
 
-## 🚨 Vulnerability Assessment
+**4. Database Backup Exposure**
 
-The educational case study identifies seven security findings.
+The exercise illustrated how an improperly stored database backup could expose confidential organisational information.
 
-| No. | Vulnerability | Risk |
+**5. Connecting Findings**
+
+An important part of this milestone was understanding how information discovered through different sources can be connected to build a clearer picture of a security weakness.
+
+**Key Learning:** Organisations must protect file metadata, restrict directory access and store database backups securely.
+
+### Milestone 4 – Penetration Testing Report
+
+The final milestone focused on documenting the findings in a structured security report.
+
+The reporting process included:
+
+- Identifying security vulnerabilities.
+- Recording affected application areas.
+- Classifying findings according to severity.
+- Understanding potential security impacts.
+- Preparing remediation recommendations.
+- Organising findings into a professional assessment summary.
+
+**Key Learning:** A penetration-testing report should explain not only what the vulnerability is, but also why it matters and how it can be fixed.
+
+## 6. Vulnerability Assessment and Findings
+
+The exercise identified seven major security findings.
+
+| ID | Vulnerability | Severity |
 |---|---|---|
-| 1 | Username Enumeration | Medium |
-| 2 | SQL Injection and Authentication Bypass | Critical |
-| 3 | Inadequate Access Control for Protected Documents | High |
-| 4 | Weak PDF Password Protection | High |
-| 5 | Sensitive PDF Metadata Exposure | Medium |
-| 6 | Directory Listing Misconfiguration | Critical |
-| 7 | Exposed Database Backup and Information Disclosure | Critical |
+| V01 | Username Enumeration | Medium |
+| V02 | SQL Injection and Authentication Bypass | Critical |
+| V03 | Inadequate Access Control for Protected Documents | High |
+| V04 | Weak PDF Password Protection | High |
+| V05 | Sensitive PDF Metadata Exposure | Medium |
+| V06 | Directory Listing Misconfiguration | Critical |
+| V07 | Database Backup Exposure and Information Disclosure | Critical |
 
-**Note:** Risk classifications are reproduced from the supplied training exercise and are not independently validated ratings.
+*Severity classifications are based on the supplied training exercise.*
 
-## 📊 Risk Analysis
+### Risk Distribution
 
-The identified findings demonstrate how multiple security weaknesses can affect an application's confidentiality and security.
+- Critical: 3 findings
+- High: 2 findings
+- Medium: 2 findings
+- Total: 7 findings
 
-- **Critical:** Authentication bypass, exposed directories and database backup exposure.
-- **High:** Inadequate document access controls and weak document passwords.
-- **Medium:** Username enumeration and sensitive metadata exposure.
+These findings demonstrate how weaknesses in different application components can contribute to unauthorised access and information disclosure.
 
-These findings highlight the importance of implementing security controls at multiple levels rather than relying on a single protection mechanism.
+## 7. Security Impact Analysis
 
-## 🛡️ Recommendations and Remediation
+**Username Enumeration – Medium**
 
-| Vulnerability | Recommended Security Measure |
+Different authentication error messages can help an attacker identify valid accounts.
+
+**SQL Injection – Critical**
+
+Improper input validation can allow unauthorised database interactions and compromise authentication.
+
+**Inadequate Document Access Control – High**
+
+Insufficient access restrictions can expose confidential documents to unauthorised users.
+
+**Weak PDF Password Protection – High**
+
+Weak passwords can reduce the effectiveness of document encryption.
+
+**PDF Metadata Exposure – Medium**
+
+Unnecessary metadata can reveal internal information about document authorship and organisational processes.
+
+**Directory Listing – Critical**
+
+An exposed directory can reveal files and resources that should not be publicly accessible.
+
+**Database Backup Exposure – Critical**
+
+Publicly accessible backups can expose sensitive organisational information and database contents.
+
+## 8. Recommendations and Remediation
+
+Based on the findings, I organised the following security recommendations:
+
+| Finding | Recommended Remediation |
 |---|---|
-| Username Enumeration | Use generic authentication error messages. |
-| SQL Injection | Implement parameterised queries and prepared statements. |
-| Document Access Weakness | Store confidential documents securely with proper access controls. |
-| Weak PDF Passwords | Enforce strong, unique passwords and suitable encryption. |
+| Username Enumeration | Use consistent authentication error messages. |
+| SQL Injection | Implement prepared statements and parameterised queries. |
+| Document Access Control | Apply proper authentication and authorisation checks. |
+| Weak PDF Passwords | Enforce strong, unique passwords and appropriate encryption. |
 | Metadata Exposure | Remove unnecessary sensitive metadata before sharing documents. |
 | Directory Listing | Disable directory indexing on web servers. |
-| Database Backup Exposure | Store backups outside publicly accessible directories and restrict access. |
+| Backup Exposure | Store backups outside publicly accessible directories and restrict access. |
 
-## 🧰 Tools and Technologies
+### Additional Security Measures
 
-The supplied exercise references the following tools and technologies:
+- Perform regular security assessments.
+- Follow secure software development practices.
+- Apply security updates and patches.
+- Restrict access according to user roles.
+- Monitor application activity.
+- Maintain secure backup and recovery procedures.
 
-- **Kali Linux:** Security testing environment.
-- **cURL:** HTTP requests and reconnaissance.
-- **PDF Hash Calculator:** Understanding PDF hash extraction.
-- **Password Cracker:** Learning password-strength testing concepts.
-- **qpdf:** PDF document encryption and decryption operations.
-- **ExifTool:** Metadata examination.
-- **SQL:** Understanding database backup structures.
-- **ChatGPT:** Converting technical data into readable information.
+## 9. Key Learning Outcomes
 
-*These are tools referenced in the training solution, not a claim that every tool was independently executed by the author.*
+This project helped me understand several important cybersecurity concepts:
 
-## 📚 Key Learning Outcomes
-
-Through this case study, the following concepts were explored:
-
-1. Fundamentals of penetration testing methodology.
-2. Authentication and access-control weaknesses.
-3. SQL injection risks.
-4. Password security and document encryption.
+1. The role of reconnaissance in penetration testing.
+2. Authentication weaknesses and username enumeration.
+3. SQL injection and secure input validation.
+4. PDF encryption and password security.
 5. Digital document metadata analysis.
 6. Information disclosure through server misconfiguration.
 7. Database backup security.
-8. Vulnerability classification and remediation.
+8. Vulnerability severity classification.
+9. Security reporting and remediation planning.
 
-## 📝 Conclusion
+It also helped me understand how different vulnerabilities can be connected and why a structured assessment is important.
 
-The Mediroza case study demonstrates how multiple security weaknesses can create opportunities for unauthorised information access.
+## 10. Conclusion
 
-It highlights the importance of secure authentication, proper input validation, document protection, metadata sanitisation and secure server configuration.
+Working through the Mediroza penetration-testing case study helped me develop a better understanding of web application security and vulnerability assessment.
 
-The exercise provided an opportunity to understand vulnerability identification, security risk assessment and the importance of effective remediation in web application security.
+The exercise covered several important areas, from initial reconnaissance and authentication security to document protection, metadata examination and information disclosure.
 
----
+One of the most important lessons I learned is that application security cannot depend on a single security mechanism. Proper authentication, secure coding practices, access controls, document protection and server configuration must work together.
 
-## ⚠️ Disclaimer
+This project strengthened my understanding of penetration-testing methodology and the importance of documenting security findings with clear remediation recommendations.
 
-This repository documents an educational case study based on supplied cybersecurity training material.
+## 11. Project Information
 
-It is not an independently verified penetration test or a claim of authorisation to test any real-world hospital or website.
+| Detail | Information |
+|---|---|
+| Project | Mediroza Penetration Testing |
+| Domain | Cybersecurity |
+| Focus | Web Application Security |
+| Project Type | Educational Case Study |
+| Reference | Networkwalks Training Exercise |
+| Author | [Your Name] |
+| Year | 2026 |
 
-No patient records, personal information, database backups, passwords, authentication payloads or confidential source files are included in this repository.
+## 12. Disclaimer
 
-All security testing must be performed only in authorised environments with explicit written permission.
+This repository documents my learning and analysis of an educational penetration-testing exercise based on supplied training material.
+
+It is not an independently verified penetration test or a claim of independently testing a real-world hospital.
+
+No patient records, personal information, database backups, passwords, authentication payloads or confidential files are included in this repository.
+
+All security testing must be conducted only in authorised environments with explicit written permission.
 
 ---
 
 <div align="center">
 
-**Created for Educational and Cybersecurity Learning Purposes**
+**LEARN • ANALYSE • IDENTIFY • SECURE**
 
-🔐 Learn • Identify • Analyse • Secure
+*Building cybersecurity knowledge through practical learning and security analysis.*
 
 </div>
