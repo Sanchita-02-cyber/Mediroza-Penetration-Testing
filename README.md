@@ -270,7 +270,7 @@ This project strengthened my understanding of penetration-testing methodology an
 | Focus | Web Application Security |
 | Project Type | Educational Case Study |
 | Reference | Networkwalks Training Exercise |
-| Author | [Your Name] |
+| Author | Sanchita Gandhi |
 | Year | 2026 |
 
 ## 12. Disclaimer
